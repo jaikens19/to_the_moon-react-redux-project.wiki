@@ -20,16 +20,13 @@ Minimum Viable Product Feature List
 - Displays all created watchlists
 
 ## 4. Assets/Stock Detail
-- 
-- 
-- 
-- 
+- User should see all data pertaining to selected stock
+- User should be able to view buy/sell price
+- User should see graph for selected stock
 
 ## 5. Watchlist
-- 
-- 
+- User should be able to create a watchlist
+- User should be able to add stocks to watchlist
 
 ## 6. Asset/Stock search
-- 
-- 
-
+- Users should be able to search for any stock by name/symbol
