@@ -1,1 +1,18 @@
-Welcome to the to_the_moon-react-redux-project wiki!
+Welcome to the *to_the_moon-react-redux-project* wiki!
+
+*To The Moon* offers a fresh visual take on [Robinhood](https://robinhood.com/) while allowing ~~all~~ most of the same functionality. 
+
+## [API Routes]()
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+
+## [Database Schema]()
+Schema of the PostgresQL database
+
+## [Frontend Routes]()
+Routes that return an HTML page that the user can interact with
+
+## [MVP Feature List]()
+List of features needed for the minimum viable product (MVP)
+
+## [User Stories]()
+List of user stories for each feature and their respective acceptance criteria
