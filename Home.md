@@ -1,6 +1,6 @@
 Welcome to the *to_the_moon-react-redux-project* wiki!
 
-*To The Moon* offers a fresh visual take on [Robinhood](https://robinhood.com/) while allowing ~~all~~ most of the same functionality. 
+*To The Moon* offers a fresh visual take on [Robinhood](https://robinhood.com/) while including most of the same functionality. 
 
 ## [API Routes]()
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
