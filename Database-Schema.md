@@ -16,7 +16,7 @@
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| listName | varchar(25) | not null |
+| name | varchar(25) | not null |
 | userId | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
